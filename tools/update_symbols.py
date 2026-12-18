@@ -51,7 +51,7 @@ def kotlin(names):
         seen.add(prop)
         properties.append(f'    val {prop}: MotionSymbol get() = MotionSymbol("{name}", fill)')
     (output / "MotionIcons.kt").write_text("package com.feldman.motion\n\n" + header +
-        "object MotionIcons {\n    val Filled = MotionIconSet(1f)\n    val Outlined = MotionIconSet(0f)\n    val Default = Filled\n}\n\n" +
+        "object MotionIcons {\n    val Filled = MotionIconSet(1f)\n    val Outlined = MotionIconSet(0f)\n    val Default = Outlined\n}\n\n" +
         "class MotionIconSet internal constructor(private val fill: Float) {\n" + "\n".join(properties) + "\n}\n", encoding="utf-8", newline="\n")
 
 

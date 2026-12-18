@@ -4,7 +4,7 @@ package com.feldman.motion
 object MotionIcons {
     val Filled = MotionIconSet(1f)
     val Outlined = MotionIconSet(0f)
-    val Default = Filled
+    val Default = Outlined
 }
 
 class MotionIconSet internal constructor(private val fill: Float) {
